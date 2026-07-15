@@ -26,13 +26,13 @@
 | `setup-matt-pocock-skills` | 批量装 Matt 系 skills | 安装器 skill，装完通常可禁用 |
 | `excel-mcp` | Excel MCP 工作流说明 | 常配合独立 Excel MCP server |
 | `chinese-novelist` | 中文小说创作 | 专项；非默认开发包 |
-| `md-to-styled-html` | md→HTML | 若仅本机有，确认许可后再公开 |
 
 ## 本仓已 vendoring
 
 | 路径 | 说明 |
 |---|---|
 | `templates/skills/examples/quantum/*` | 量子知识图谱项目示例 skills（6 个） |
+| `templates/skills/global/md-to-styled-html/` | Markdown → 风格化 HTML（KaTeX / sidebar / awesome-design-md） |
 
 ## MCP（配置示例在 `templates/mcp/`）
 
