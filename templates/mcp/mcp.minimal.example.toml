@@ -1,0 +1,12 @@
+# reasonix-craft: minimal MCP set
+# Merge into Reasonix config.toml. Do NOT commit real secrets.
+
+[[plugins]]
+name    = "memory"
+command = "npx"
+args    = ["-y", "@modelcontextprotocol/server-memory"]
+
+[[plugins]]
+name    = "open-websearch"
+command = "npx"
+args    = ["-y", "open-websearch"]

@@ -1,0 +1,24 @@
+# reasonix-craft: research-oriented MCP set
+# Merge into Reasonix config.toml. Do NOT commit real secrets.
+# Requires: npx, uvx, env PAPER_SEARCH_MCP_UNPAYWALL_EMAIL
+
+[[plugins]]
+name    = "memory"
+command = "npx"
+args    = ["-y", "@modelcontextprotocol/server-memory"]
+
+[[plugins]]
+name    = "open-websearch"
+command = "npx"
+args    = ["-y", "open-websearch"]
+
+[[plugins]]
+name    = "paper-search-mcp"
+command = "uvx"
+args    = ["paper-search-mcp"]
+env     = { PAPER_SEARCH_MCP_UNPAYWALL_EMAIL = "${PAPER_SEARCH_MCP_UNPAYWALL_EMAIL}" }
+
+[[plugins]]
+name    = "chrome-devtools"
+command = "npx"
+args    = ["-y", "chrome-devtools-mcp@latest", "--autoConnect"]
